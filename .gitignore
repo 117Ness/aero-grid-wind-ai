@@ -39,3 +39,8 @@ env/
 # Operating System files
 .DS_Store
 Thumbs.db
+
+api/.venv/
+web/node_modules/
+web/.next/
+web/.env.local
